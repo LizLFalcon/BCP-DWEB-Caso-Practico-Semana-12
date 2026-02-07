@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Login con Registro y API</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div><h1>Login de Usuarios</h1>
+<img src="https://www.pikpng.com/pngl/b/368-3681922_descripcin-general-de-privacidad-huellas-de-perro-marron.png" id="huellita"></div>
+
+  
+  <div id="login-section">
+    <h2>Acceder</h2>
+    <input id="login-username" placeholder="Usuario" />
+    <input id="login-password" type="password" placeholder="Contraseña" />
+    <button id="login-btn">Ingresar</button>
+    <p id="login-msg"></p>
+  </div>
+
+ 
+  <div id="register-section">
+    <h2>Registrar nuevo usuario</h2>
+    <input id="reg-username" placeholder="Usuario" />
+    <input id="reg-password" type="password" placeholder="Contraseña" />
+    <input id="reg-age" type="number" placeholder="Edad" />
+    <input id="reg-email" type="email" placeholder="Correo electrónico" />
+    <button id="register-btn">Registrar</button>
+    <p id="register-msg"></p>
+  </div>
+
+
+  <div id="welcome-section" class="hidden">
+    <h2 id="welcome-msg"></h2>
+    <button id="get-btn">Petición GET</button>
+    <button id="post-btn">Petición POST</button>
+    <div id="api-result"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

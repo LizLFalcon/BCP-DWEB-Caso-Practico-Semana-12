@@ -1,0 +1,115 @@
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  margin: 0;
+  height: 100vh;              
+  display: flex;             
+  justify-content: center;    
+  align-items: center;        
+  background-image:url(https://img.freepik.com/vector-gratis/marco-perros-sobre-fondo-blanco_53876-99295.jpg?semt=ais_hybrid&w=740&q=80);
+  color: #333;
+}
+h1{
+    margin: 5px;
+    padding-right: 50px;
+    color: #333;
+}
+ #huellita{
+  display: block;          
+  margin: 30px;      
+  width: 60px;             
+  padding-left: 50px;
+  height: auto;           
+}
+
+#login-section,
+#register-section,
+#welcome-section {
+  width: 320px;               
+  padding: 20px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  background-color: #fff;
+  box-shadow: 4px 4px 12px rgba(0,0,0,0.1);
+  text-align: center;        
+}
+
+
+input {
+  display: block;
+  margin: 10px auto;
+  padding: 8px;
+  width: 90%;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  margin-top: 12px;
+  padding: 10px 16px;
+  cursor: pointer;
+  background-color: #ffbb00;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  font-weight: bold;
+  width: 100%;
+}
+
+button:hover {
+  background-color: #cd7f20;
+}
+
+
+#login-msg,
+#register-msg {
+  font-weight: bold;
+  margin-top: 10px;
+  color: #d9534f; 
+}
+
+#welcome-msg {
+  font-size: 1.2rem;
+  color: #239c3f; 
+}
+
+.hidden {
+  display: none;
+}
+
+
+p {
+  margin-top: 8px;
+  font-size: 0.9rem;
+}
+
+#login-msg,
+#register-msg {
+  font-weight: bold;
+  color: #cf6679;
+}
+
+#welcome-msg {
+  font-size: 1.2rem;
+  color: #28bd69; 
+}
+
+
+.hidden {
+  display: none;
+}
+
+#welcome-section {
+  margin-top: 20px;
+  padding: 15px;
+  border: 2px solid #333;
+  border-radius: 6px;
+  background-color: #1e1e1e;
+}
+
+#api-result {
+  margin-top: 15px;
+  padding: 10px;
+  border: 1px dashed #555;
+  background-color: #2c2c2c;
+  color: #e0e0e0;
+}
